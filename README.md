@@ -1,16 +1,14 @@
-# h1d023098_tugas7
+## Penjelasan Kode
+---
 
-A new Flutter project.
+# Halaman Login
 
-## Getting Started
+<img width="562" height="89" alt="image" src="https://github.com/user-attachments/assets/138ec81b-c85a-4d61-919c-fde7cd464b32" />  <br>
+Menyimpan username ke local storage agar bisa diakses di halaman lain
+<br>
 
-This project is a starting point for a Flutter application.
+# Sidemenu
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="518" height="97" alt="image" src="https://github.com/user-attachments/assets/95ea78ff-9ac1-4a1e-8182-1a7a3f5e5826" /> <br>
+Mengganti halaman saat ini tanpa menambah history dan Mencegah drawer stack yang menumpuk
+<br>
